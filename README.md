@@ -55,9 +55,9 @@ We repeat these steps until the clusters’ centroids stop changing. But there a
 
 Mathematically, we find a local minimum of the following cost function, known as the distortion:
 
-[latex] - `\sum_{n=1}^N \|\mathbf{x}_n - \boldsymbol{\mu}_{z_n}\|^2`
+$$\sum_{n=1}^N \|\mathbf{x}_n - \boldsymbol{\mu}_{z_n}\|^2$$
 
-where [latex] - `\boldsymbol{\mu}_k = \frac{1}{N_k}\sum_{n:z_n=k}\mathbf{x}_n`  is the k-cluster center and [latex] - `z_n^* = \arg \min_k \| \mathbf{x}_n - \boldsymbol{\mu}_k \|^2` is the closest cluster of [latex] - `\mathbf{x}_n`.
+where $$\boldsymbol{\mu}_k = \frac{1}{N_k}\sum_{n:z_n=k}\mathbf{x}_n$$  is the k-cluster center and $$z_n^* = \arg \min_k \| \mathbf{x}_n - \boldsymbol{\mu}_k \|^2$$ is the closest cluster of $$\mathbf{x}_n$$.
 
 Describing the approach we miss one important detail - we took the number of clusters for granted and do not consider how to choose this value.
 
@@ -144,7 +144,7 @@ EM is the **expectation maximization** algorithm. This method is designed for cl
 
 The goal of EM is to maximize the log likelihood of the observed data:
 
-[latex] - `l(\boldsymbol{\theta}) = \sum_{n=1}^{N_D} \log p(\mathbf{y}_n | \boldsymbol{\theta}) = \sum_{n=1}^{N_D} \log \left[ \sum_{\mathbf{z}_n} p(\mathbf{y}_n, \mathbf{z}_n | \boldsymbol{\theta}) \right]`
+$$l(\boldsymbol{\theta}) = \sum_{n=1}^{N_D} \log p(\mathbf{y}_n | \boldsymbol{\theta}) = \sum_{n=1}^{N_D} \log \left[ \sum_{\mathbf{z}_n} p(\mathbf{y}_n, \mathbf{z}_n | \boldsymbol{\theta}) \right]$$
 
 where $`\theta`$ are Gaussian parameters, $`z_n`$ zn are hidden data and $`y_n`$ are the visible variables.
 
