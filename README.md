@@ -210,4 +210,4 @@ We will continue our practice with a problem from *Kaggle.com*. In this chapter 
 
 Save your code in python JupyterNotebook. Your peer will load it and compare with basic solution. Your code should contain the answers to all mandatory questions. Task `additional` is on your own.
 
-💡 [Tap here]( https://forms.yandex.ru/cloud/646b47725d2a062a69d85892/) **to leave your feedback on the project**. Pedago Team really tries to make your educational experience better.
+>Please leave feedback on the project in the [feedback form.]( https://forms.yandex.ru/cloud/646b47725d2a062a69d85892/) 
