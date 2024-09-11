@@ -2,6 +2,8 @@
 
 Summary: This project is about different clustering algorithms; we will discuss how to implement and use clustering models. We will also try to combine clustering and supervised learning by adding labels of clusters as new features and measure model quality.
 
+💡 [Tap here](https://new.oprosso.net/p/4cb31ec3f47a4596bc758ea1861fb624) **to leave your feedback on the project**. It's anonymous and will help our team make your educational experience better. We recommend completing the survey immediately after the project.
+
 ## Contents
 
 1. [Chapter I. Preamble](#chapter-i-preamble)
